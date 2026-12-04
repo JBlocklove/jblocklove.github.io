@@ -1,6 +1,6 @@
 // Written by scripts/update_github.py. You can also edit it by hand.
 window.GITHUB_DATA = {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "user": "JBlocklove",
   "source": "pinned",
   "public_repos": 46,
