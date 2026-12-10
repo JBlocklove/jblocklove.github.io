@@ -1,6 +1,6 @@
 // Written by scripts/update_scholar.py. You can also edit these numbers by hand.
 window.SCHOLAR_DATA = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "name": "Jason Blocklove",
   "profile": "https://scholar.google.com/citations?user=QOd5mRIAAAAJ",
   "citations": 900,
@@ -10,8 +10,8 @@ window.SCHOLAR_DATA = {
   "cites_per_year": {
     "2023": 20,
     "2024": 167,
-    "2025": 310,
-    "2026": 397
+    "2025": 315,
+    "2026": 392
   },
   "publications": [
     {
