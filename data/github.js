@@ -1,6 +1,6 @@
 // Written by scripts/update_github.py. You can also edit it by hand.
 window.GITHUB_DATA = {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "user": "JBlocklove",
   "source": "pinned",
   "public_repos": 46,
@@ -11,7 +11,7 @@ window.GITHUB_DATA = {
       "url": "https://github.com/shailja-thakur/AutoChip",
       "description": null,
       "language": "SystemVerilog",
-      "stars": 63,
+      "stars": 64,
       "forks": 13,
       "pushed_at": "2025-03-10T22:21:29Z"
     },
