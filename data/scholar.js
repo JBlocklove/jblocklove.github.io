@@ -1,17 +1,17 @@
 // Written by scripts/update_scholar.py. You can also edit these numbers by hand.
 window.SCHOLAR_DATA = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "name": "Jason Blocklove",
   "profile": "https://scholar.google.com/citations?user=QOd5mRIAAAAJ",
-  "citations": 910,
-  "citations_recent": 908,
+  "citations": 911,
+  "citations_recent": 909,
   "h_index": 7,
   "i10_index": 6,
   "cites_per_year": {
     "2023": 20,
     "2024": 168,
     "2025": 310,
-    "2026": 406
+    "2026": 407
   },
   "publications": [
     {
@@ -23,7 +23,7 @@ window.SCHOLAR_DATA = {
     {
       "title": "Autochip: Automating hdl generation using llm feedback",
       "year": 2023,
-      "citations": 269,
+      "citations": 270,
       "id": "QOd5mRIAAAAJ:UeHWp8X0CEIC"
     },
     {
