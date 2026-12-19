@@ -1,29 +1,29 @@
 // Written by scripts/update_scholar.py. You can also edit these numbers by hand.
 window.SCHOLAR_DATA = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "name": "Jason Blocklove",
   "profile": "https://scholar.google.com/citations?user=QOd5mRIAAAAJ",
-  "citations": 911,
-  "citations_recent": 909,
+  "citations": 918,
+  "citations_recent": 916,
   "h_index": 7,
   "i10_index": 6,
   "cites_per_year": {
     "2023": 20,
     "2024": 168,
     "2025": 310,
-    "2026": 407
+    "2026": 414
   },
   "publications": [
     {
       "title": "Chip-chat: Challenges and opportunities in conversational hardware design",
       "year": 2023,
-      "citations": 464,
+      "citations": 467,
       "id": "QOd5mRIAAAAJ:u-x6o8ySG0sC"
     },
     {
       "title": "Autochip: Automating hdl generation using llm feedback",
       "year": 2023,
-      "citations": 270,
+      "citations": 273,
       "id": "QOd5mRIAAAAJ:UeHWp8X0CEIC"
     },
     {
@@ -77,7 +77,7 @@ window.SCHOLAR_DATA = {
     {
       "title": "Scream: Secure channels for real-time evaluation of additive manufacturing",
       "year": 2026,
-      "citations": 1,
+      "citations": 2,
       "id": "QOd5mRIAAAAJ:UebtZRa9Y70C"
     },
     {
