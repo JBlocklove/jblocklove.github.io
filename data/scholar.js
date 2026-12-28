@@ -1,29 +1,29 @@
 // Written by scripts/update_scholar.py. You can also edit these numbers by hand.
 window.SCHOLAR_DATA = {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "name": "Jason Blocklove",
   "profile": "https://scholar.google.com/citations?user=QOd5mRIAAAAJ",
-  "citations": 938,
-  "citations_recent": 936,
+  "citations": 941,
+  "citations_recent": 939,
   "h_index": 7,
   "i10_index": 6,
   "cites_per_year": {
     "2023": 20,
     "2024": 168,
     "2025": 311,
-    "2026": 428
+    "2026": 431
   },
   "publications": [
     {
       "title": "Chip-chat: Challenges and opportunities in conversational hardware design",
       "year": 2023,
-      "citations": 472,
+      "citations": 473,
       "id": "QOd5mRIAAAAJ:u-x6o8ySG0sC"
     },
     {
       "title": "Autochip: Automating hdl generation using llm feedback",
       "year": 2023,
-      "citations": 281,
+      "citations": 283,
       "id": "QOd5mRIAAAAJ:UeHWp8X0CEIC"
     },
     {
