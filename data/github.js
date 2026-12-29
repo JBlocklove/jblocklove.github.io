@@ -1,6 +1,6 @@
 // Written by scripts/update_github.py. You can also edit it by hand.
 window.GITHUB_DATA = {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "user": "JBlocklove",
   "source": "pinned",
   "public_repos": 47,
@@ -22,7 +22,7 @@ window.GITHUB_DATA = {
       "description": null,
       "language": "Verilog",
       "stars": 62,
-      "forks": 8,
+      "forks": 7,
       "pushed_at": "2026-10-10T00:41:27Z"
     },
     {
