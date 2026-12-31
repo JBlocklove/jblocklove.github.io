@@ -1,23 +1,23 @@
 // Written by scripts/update_scholar.py. You can also edit these numbers by hand.
 window.SCHOLAR_DATA = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "name": "Jason Blocklove",
   "profile": "https://scholar.google.com/citations?user=QOd5mRIAAAAJ",
-  "citations": 941,
-  "citations_recent": 939,
+  "citations": 942,
+  "citations_recent": 940,
   "h_index": 7,
   "i10_index": 6,
   "cites_per_year": {
     "2023": 20,
     "2024": 168,
     "2025": 311,
-    "2026": 431
+    "2026": 432
   },
   "publications": [
     {
       "title": "Chip-chat: Challenges and opportunities in conversational hardware design",
       "year": 2023,
-      "citations": 473,
+      "citations": 474,
       "id": "QOd5mRIAAAAJ:u-x6o8ySG0sC"
     },
     {
